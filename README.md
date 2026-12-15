@@ -13,25 +13,28 @@ Ejercicios de la asignatura **Acceso a Datos** del 2º curso de DAM y algún pro
 - **XML con DOM**: crear, leer, modificar y borrar nodos y atributos.
 - **JSON con Gson**: leer y escribir objetos y listas.
 - **Bases de datos relacionales con JDBC**: `PreparedStatement`, transacciones y pool de conexiones con Apache Commons DBCP sobre MySQL en Docker.
-- **Migraciones** entre todos los formatos (TXT, binario, XML, JSON y base de datos).
+- **Hibernate / JPA** con Maven: entidades, `persistence.xml` y entidades generadas a partir de una base de datos.
+- **Migraciones** entre formatos, por ejemplo de XML a JSON.
 
 ## 🗂️ Estructura
 
 | Carpeta | Contenido |
 |---|---|
-| [`Tema_Tema_paso_paso`](Tema_Tema_paso_paso) | Primeros ejercicios de ficheros, serialización, XML DOM y JSON |
 | [`Acceso-Datos/Acceso_Datos_DAM`](Acceso-Datos/Acceso_Datos_DAM) | Ficheros secuenciales y de acceso aleatorio, agenda en XML, ejercicios de boletín |
-| [`Acceso-Datos/Acceso_Datos_Dam2`](Acceso-Datos/Acceso_Datos_Dam2) | Más ejercicios del boletín 1 |
 | [`Acceso-Datos/Acceso_datos_JSON`](Acceso-Datos/Acceso_datos_JSON) | JSON con Gson y migración de XML a JSON |
-| [`Acceso-Datos/Acceso_BBDD_relacionales`](Acceso-Datos/Acceso_BBDD_relacionales) | JDBC, pool de conexiones y [apuntes de JDBC](Acceso-Datos/Acceso_BBDD_relacionales/Apuntes_JDBC.md) |
-| [`Acceso-Datos/Examen_AccesoDatos`](Acceso-Datos/Examen_AccesoDatos) | ⭐ Resumen completo: un ejemplo de cada operación y las 18 migraciones entre formatos ([ver README](Acceso-Datos/Examen_AccesoDatos/README.md)) |
+| [`Acceso-Datos/Examen29_Oct`](Acceso-Datos/Examen29_Oct) | Examen de ficheros: Pokédex en XML y datos de Marvel en JSON |
+| [`Acceso-Datos/Acceso_BBDD_relacionales`](Acceso-Datos/Acceso_BBDD_relacionales) | JDBC con MySQL y pool de conexiones |
+| [`Acceso-Datos/HIbernet_JPA`](Acceso-Datos/HIbernet_JPA) | Primer proyecto con Hibernate / JPA y Maven |
+| [`Acceso-Datos/PRUEBA_ACCD`](Acceso-Datos/PRUEBA_ACCD) | Entidades generadas con Hibernate desde una base de datos de clientes, pedidos y pagos |
+| [`Acceso-Datos/adat-jpa3Automatizar_Listas`](Acceso-Datos/adat-jpa3Automatizar_Listas) | JPA sobre una base de datos de países, regiones e idiomas |
+| [`Acceso-Datos/Alumnos`](Acceso-Datos/Alumnos) | Ejercicio de alumnos con Maven |
 
 ## ▶️ Cómo ejecutarlo
 
 1. Clona el repo: `git clone https://github.com/MarioCarcalete/Ejercicios-Java-PP.git`
-2. En Eclipse: **File → Import → Existing Projects into Workspace** y elige el proyecto que quieras.
+2. En Eclipse: **File → Import → Existing Projects into Workspace** (o **Existing Maven Projects** para los que tienen `pom.xml`) y elige el proyecto que quieras.
 3. Las librerías (Gson, conector MySQL, Commons DBCP) están en la carpeta `lib/` de cada proyecto.
-4. Para los ejercicios de base de datos hace falta MySQL. En [`DOCKER.md`](Acceso-Datos/Examen_AccesoDatos/DOCKER.md) está explicado cómo levantarlo con Docker.
+4. Para los ejercicios de base de datos hace falta MySQL (yo lo levanto con Docker).
 
 ---
 
